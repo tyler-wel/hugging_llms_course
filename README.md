@@ -1,4 +1,13 @@
-# The Hugging Face Course
+# Personal Notes - Hugging Face Course
+
+> **Note:** This is a personal repository containing my notes and modifications based on the original [Hugging Face Course](https://github.com/huggingface/course).
+>
+> **Original Repository:** https://github.com/huggingface/course
+> **License:** Apache 2.0 (see LICENSE file)
+
+---
+
+## The Hugging Face Course
 
 This repo contains the content that's used to create the **[Hugging Face course](https://huggingface.co/course/chapter1/1)**. The course teaches you about applying Transformers to various tasks in natural language processing and beyond. Along the way, you'll learn how to use the [Hugging Face](https://huggingface.co/) ecosystem — [🤗 Transformers](https://github.com/huggingface/transformers), [🤗 Datasets](https://github.com/huggingface/datasets), [🤗 Tokenizers](https://github.com/huggingface/tokenizers), and [🤗 Accelerate](https://github.com/huggingface/accelerate) — as well as the [Hugging Face Hub](https://huggingface.co/models). It's completely free and open-source!
 
