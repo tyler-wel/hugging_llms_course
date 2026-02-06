@@ -212,7 +212,7 @@ def build_notebook(fname, title, output_dir="."):
         ]
 
         # Install cell
-        installs = ["!pip install datasets evaluate transformers[sentencepiece]"]
+        installs = ["!uv pip install datasets evaluate transformers"]
         if section_name in sections_with_accelerate:
             installs.append("!pip install accelerate")
             installs.append(
